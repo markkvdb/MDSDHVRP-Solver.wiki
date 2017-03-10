@@ -1,5 +1,3 @@
-## Perturbation
-
 Three destroy operators (remove q customers) + 1 repair operator (reinserts customers).
 
 ### randomRemoval(solution) ###
